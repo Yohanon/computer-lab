@@ -6,13 +6,10 @@ for i in range(n):
 n = int(input("Please n: "))
 l_new=[]
 for i in l:
-  _=i-n
+  _=n-i
   if _ > 0:
     l_new.append(_)
 print("New list: ",l_new)
 print("Number of elements in new list: ",len(l_new))
 print("Number of elements removed from the list: ",len(l)-len(l_new))
 print("Sum of elements of new list: ",sum(l_new))
-  
-  
-        

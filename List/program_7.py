@@ -1,7 +1,7 @@
 n = int(input("How many teachers name you want to enter: "))
 Teachers = []
 for i in range(n):
-    name = input("Enter teacher name: ")
+    name = input("Enter teacher name: ").strip()
     Teachers.append(name)
 
 TeacherName = input("Enter name to search: ")
