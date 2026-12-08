@@ -1,0 +1,11 @@
+n = int(input("How many teachers: "))
+Teachers = []
+for i in range(n):
+    name = input("Enter teacher name: ")
+    Teachers.append(name)
+
+TeacherName = input("Enter name to search: ")
+
+for i in range(len(Teachers)):
+    if Teachers[i].lower() == TeacherName.lower():
+        print(Teachers[i], "at", i)
