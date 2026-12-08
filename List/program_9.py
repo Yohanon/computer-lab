@@ -1,4 +1,4 @@
-n = int(input("How many students: "))
+n = int(input("How many students mark you want to enter: "))
 marks = []
 for i in range(n):
     m = int(input("Enter student mark: "))
